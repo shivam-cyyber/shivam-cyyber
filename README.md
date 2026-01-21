@@ -1,16 +1,20 @@
-## Hi there 👋
-
-<!--
-**shivam-cyyber/shivam-cyyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Shivam 👋
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 BCA Graduate  
+🔐 Aspiring SOC Analyst  
+📚 Learning Networking | Linux | Python | Security  
+
+### 🔧 Skills
+- Networking (TCP/IP, OSI, Subnetting)
+- Linux Basics
+- Python Basics
+- Cybersecurity Fundamentals
+
+### 🎯 Current Goal
+- Become SOC Analyst Level 1
+- Build strong blue-team fundamentals
+  
+
+
